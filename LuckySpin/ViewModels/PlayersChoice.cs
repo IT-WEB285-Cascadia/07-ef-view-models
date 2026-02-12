@@ -1,10 +1,13 @@
+using System.ComponentModel.DataAnnotations;
 using LuckySpin.Models;
+using Microsoft.EntityFrameworkCore;
 namespace LuckySpin.ViewModels
 {
     public class PlayersChoice
     {
         public Player Player { get; set; }
-        //TODO: Add  additional properties needed to pre-fill the PlayersChoice View.
-
+        //DONE: Add  additional properties needed to pre-fill the PlayersChoice View.
+        public ICollection<Player> Players { get; set;}
+        public ICollection<Game> Games { get; set;}
     }
 }
